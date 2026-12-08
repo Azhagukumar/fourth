@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: white;
+    }
+    *{
+        margin: 0%;
+        padding: 0%;
+    }
+    .header{
+        font-weight: bold;
+        text-align: center;
+        color: purple;
+        padding: 100px;
+        font-size: larger;   
+    }
+    p{
+        text-align: center;
+        font-weight: bold;
+        font-family: 'Courier New', Courier, monospace;
+        color: rgb(139, 8, 89);
+        padding: 0%;
+
+    }
+    h4{
+        color: rgb(13, 10, 187);
+    }
+    .btn{
+        background-color: aqua;
+        border-radius: 5px;
+        color: rgb(76, 76, 110);
+        font-weight: bold;
+        height: 50px;
+        width: 90px;
+        font-size:medium;
+        margin-top: 5%;
+    }
+.banner{
+    border: 2px solid black;
+    background: linear-gradient(purple,rgb(92, 23, 184));
+    height: 200px;
+    width: 80%;
+    border-style: none;
+    position: relative;
+    margin-left: 100px;
+    bottom: 50px;
+}
+.banner::before{
+    position: absolute;
+    left: 20%;
+    content: "";
+     background-color: white;
+    height: 40px;
+    width: 60%;
+}
+.banner::after{
+    position:absolute;
+    left: 20%;
+    content: "";
+    background-color: white;
+    height: 40px;
+    width: 60%;
+    bottom: 0%;
+}
+.img{
+    text-decoration: underline;
+    color: black;
+}
+</style>
+<body>
+    <div class="main">
+    <div class="header"><h2>Welcome!</h2>
+    <h4>Placerat orci nulla pellentesque dignissim enim sit.</h4>
+    </div>
+    <div class="banner"></div>
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+    Animi deserunt, quisquam exercitationem aliquid sit magnam ,<br>
+    quas laborum itaque,<br>
+          molestiae veritatis beatae, quia voluptates.<br>
+          Aut qui repellendus quasi vel,<br>
+     debitis molestias?<br>
+     Image from <span class="img">Freepik</span></p>
+    <p><button class="btn">Read More
+            <a href="ak.html"></a>
+    </button></p>
+</body>
+</html>
